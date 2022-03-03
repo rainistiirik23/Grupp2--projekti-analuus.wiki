@@ -30,4 +30,12 @@
   - Perekonna nime
 - ja siis vajutad nuppu "KINNITA"
 
+## koduleht
+
+![image](https://user-images.githubusercontent.com/93243148/156538768-f7c9dac1-c8f3-4145-a4cb-37d052def4fa.png)
+
+- Sellel leheküljel saad otsida kettaste laenutuskohti vajutades nupule "OTSI LAENUTUSKOHTI"
+  - Saad ka täpsemalt otsida vajutades nupule "TÄPSEM OTSING"
+- Kui teile on soov ketas laenutuse anda vajuta nuppu "ANNA KETTAS"
+
 
