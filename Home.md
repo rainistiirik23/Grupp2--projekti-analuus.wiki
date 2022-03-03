@@ -1,6 +1,6 @@
-### Discgolfi ketaste rendi app
+# Discgolfi ketaste rendi app
 
-# Süsteemikasutajad - Admin / Kasutaja
+## Süsteemikasutajad - Admin / Kasutaja
 ## Funktsioonid
 - Admin
   - sisestab ketta info
