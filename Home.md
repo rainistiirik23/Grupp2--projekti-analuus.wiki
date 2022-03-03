@@ -44,4 +44,12 @@
 
 - Asukoha lehel saad drop menust valida oma asukoha järgi maakonna ja seal näitab valitud maakonnas olevad ladusi, nende kaugust ja seal olevate ketaste arvu.
 
+## Kettad
+
+![image](https://user-images.githubusercontent.com/93243148/156562952-4151ad81-1827-4941-965e-4127c94db810.png)
+
+- Siin näitab mitut erinevat varianti kettaid laos on ja kui palju neid on.
+  - seal näitab ka ketta täpsemat infot ( kiirus jne )
+
+
 
