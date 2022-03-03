@@ -17,3 +17,17 @@
 ![image](https://user-images.githubusercontent.com/93243148/156537230-f275b191-07e3-406b-b940-757266de972c.png)
 
 - Sisse logimisel pead panema oma kasutajanime ja parooli, kui sul kasutaja juba olemas.
+
+## Registreerimine
+
+![image](https://user-images.githubusercontent.com/93243148/156537845-b8afa116-34b4-4fff-8021-fdd46461b828.png)
+
+- Kui sul kasutajat veel ei ole, siis pead sa registreerima. Selleks pead endale peanema:
+ - Kasutaja nime
+ - Parooli
+ - E-maili
+ - Eesnime
+ - Perekonna nime
+ja siis vajutad nuppu "KINNITA"
+
+
