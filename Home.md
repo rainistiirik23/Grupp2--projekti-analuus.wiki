@@ -38,4 +38,10 @@
   - Saad ka täpsemalt otsida vajutades nupule "TÄPSEM OTSING"
 - Kui teile on soov ketas laenutuse anda vajuta nuppu "ANNA KETTAS"
 
+## Asukoht
+
+![image](https://user-images.githubusercontent.com/93243148/156561548-1a548760-e56b-40ca-a6d7-68a954fa7466.png)
+
+- Asukoha lehel saad drop menust valida oma asukoha järgi maakonna ja seal näitab valitud maakonnas olevad ladusi, nende kaugust ja seal olevate ketaste arvu.
+
 
