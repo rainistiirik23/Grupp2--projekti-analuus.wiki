@@ -50,6 +50,9 @@
 
 - Siin näitab mitut erinevat varianti kettaid laos on ja kui palju neid on.
   - seal näitab ka ketta täpsemat infot ( kiirus jne )
+  - kui valid omale sobiva ketta näed ka sellest pilti
+  - kui oled kettaga rahul saad selle broneerida vajutades broneerimis nuppu.
+
 
 
 
