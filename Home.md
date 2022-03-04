@@ -14,9 +14,6 @@
   - otsida enda asukoha järgi
 ## Sisse logimine
 
-[untitled_diagram.drawio-2.pdf](https://github.com/rainistiirik23/Grupp2--projekti-analuus/files/8184412/untitled_diagram.drawio-2.pdf)
-
-
 - Sisse logimisel pead panema oma kasutajanime ja parooli, kui sul kasutaja juba olemas.
 - Kui kasutajat ei ole veel olemas, on lehe all nupp registreeri.
 
@@ -65,4 +62,5 @@
 
 ## Andmebaasimudel
 
-https://itmajakas.slack.com/files/U02EZ66SLBE/F035ML8CCLA/untitled_diagram.drawio-2.pdf
+[untitled_diagram.drawio-2.pdf](https://github.com/rainistiirik23/Grupp2--projekti-analuus/files/8184418/untitled_diagram.drawio-2.pdf)
+
