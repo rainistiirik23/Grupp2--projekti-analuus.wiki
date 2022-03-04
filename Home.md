@@ -62,5 +62,6 @@
 
 ## Andmebaasimudel
 
-[untitled_diagram.drawio-2.pdf](https://github.com/rainistiirik23/Grupp2--projekti-analuus/files/8184418/untitled_diagram.drawio-2.pdf)
+
+[untitled_diagram.drawio-2.pdf](https://github.com/rainistiirik23/Grupp2--projekti-analuus/files/8184435/untitled_diagram.drawio-2.pdf)
 
