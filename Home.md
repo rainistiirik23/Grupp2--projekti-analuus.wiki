@@ -62,3 +62,6 @@
 
 ![image](https://user-images.githubusercontent.com/93243148/156730123-a22104f2-c3b5-4791-bf40-35c339718122.png)
 
+## Andmebaasimudel
+
+https://itmajakas.slack.com/files/U02EZ66SLBE/F035ML8CCLA/untitled_diagram.drawio-2.pdf
