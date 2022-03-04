@@ -50,10 +50,11 @@
 
 ![image](https://user-images.githubusercontent.com/93243148/156562952-4151ad81-1827-4941-965e-4127c94db810.png)
 
-- Siin näitab mitut erinevat varianti kettaid laos on ja kui palju neid on.
-  - näitab ka ketta täpsemat infot (Speed,Glide,Turn,Fade), mis filtreerib välja sinu kriteeriumile vastavad.
-  - kui valid omale sobiva ketta näed ka sellest pilti ja infot.
-  - kui oled kettaga rahul saad selle broneerida vajutades broneerimis nuppu.
+- Siin näitab mitut erinevat ketta tüüpi(driver,mid-range ja putter) laos on ja kui palju neid on.
+- Valides endale sobima ketta tüüpi, näed nimekirja saadaval olevatest kettastest sellele tüüpile.
+- Näitab ka ketta täpsemat infot (Speed,Glide,Turn,Fade).
+- Kui valid omale sobiva ketta näed ka sellest pilti ja infot.
+- Kui oled kettaga rahul saad selle broneerida vajutades broneerimis nuppu.
 
 
 
