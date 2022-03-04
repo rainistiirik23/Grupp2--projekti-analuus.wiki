@@ -54,8 +54,11 @@
 - Valides endale sobima ketta tüüpi, näed nimekirja saadaval olevatest kettastest sellele tüüpile.
 - Näitab ka ketta täpsemat infot (Speed,Glide,Turn,Fade).
 - Kui valid omale sobiva ketta näed ka sellest pilti ja infot.
-- Kui oled kettaga rahul saad selle broneerida vajutades broneerimis nuppu.
+- Kui oled kettaga rahul saad selle broneerida vajutades broneerimise nuppu.
 
+## Täpsem otsing
 
+- Siin saab filtreerida kettaid nende omaduste ( speed, fade, turn, glide, firma )
 
+![image](https://user-images.githubusercontent.com/93243148/156730123-a22104f2-c3b5-4791-bf40-35c339718122.png)
 
