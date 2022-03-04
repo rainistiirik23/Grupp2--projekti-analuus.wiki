@@ -65,5 +65,5 @@
 
 ![andmebaasimudel](https://user-images.githubusercontent.com/93243148/156732207-62f28d40-182f-42c0-952c-319bd3f2c3ab.png)
 
-- Nooled, kus mõlemal pool on rombid on n;n suhe
-- Nooled, kus on ühel pool on 1;n suhe
+- Nooled, kus mõlemal pool on rombid on mitu;mitmele suhe
+- Nooled, kus on ühel pool on 1;mitmele suhe
