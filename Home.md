@@ -14,7 +14,8 @@
   - otsida enda asukoha järgi
 ## Sisse logimine
 
-![image](https://user-images.githubusercontent.com/93243148/156537230-f275b191-07e3-406b-b940-757266de972c.png)
+[untitled_diagram.drawio-2.pdf](https://github.com/rainistiirik23/Grupp2--projekti-analuus/files/8184412/untitled_diagram.drawio-2.pdf)
+
 
 - Sisse logimisel pead panema oma kasutajanime ja parooli, kui sul kasutaja juba olemas.
 - Kui kasutajat ei ole veel olemas, on lehe all nupp registreeri.
